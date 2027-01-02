@@ -16,11 +16,11 @@ The library is `videos/index.html`. Each video has a short name (`my-video` belo
    ffmpeg -ss 1 -i videos/my-video.mp4 -frames:v 1 -q:v 3 videos/my-video.jpg
    ```
 
-2. Add this at the top of the list in `videos/index.html`, with the real width and height:
+2. Add this in `videos/index.html`, at the top of its category (each category starts with `<h2 class="cat">`; for a new one, add that heading and a link in `<p class="cats">`), with the real width and height:
 
    ```html
    <section class="item" id="my-video"><div class="vid"><video controls playsinline preload="none" width="1920" height="1080" poster="my-video.jpg" src="my-video.mp4" aria-label="Title"></video></div>
-   <h2>Title</h2><p class="by"><time datetime="2027-01-01">1 January 2027</time>, 2 min</p><p>One or two sentences about it.</p></section>
+   <h3>Title</h3><p class="by"><time datetime="2027-01-01">1 January 2027</time>, 2 min</p><p>One or two sentences about it.</p></section>
    ```
 
    For captions, put `<track kind="captions" srclang="en" label="English" src="my-video.vtt" default>` inside `<video>`.
